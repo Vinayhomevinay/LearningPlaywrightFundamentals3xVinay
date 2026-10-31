@@ -4,8 +4,8 @@ import dotenv from 'dotenv';
  dotenv.config();
  
 
-const VWO_USER = process.env.VWO_USER;
-const VWO_PASS = process.env.VWO_PASS;
+const VWO_USER = process.env.VWO_USER?? '';
+const VWO_PASS = process.env.VWO_PASS ?? '';
 
 async function sessionstorage()
 {

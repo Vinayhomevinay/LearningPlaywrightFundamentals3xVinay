@@ -13,7 +13,8 @@ async function multiUserTest() {
     await viewerPage.goto("https://app.vwo.com/login");
     console.log("Viewer: on login page");
 
-    
+    await viewerPage.close();
+    await adminPage.close();
     await adminContext.close();
     await viewerContext.close();
     await browser.close();
